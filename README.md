@@ -12,6 +12,7 @@
   <p align="center">
     <img src="https://img.shields.io/badge/Blockchain-Web3-363636?style=flat-square" alt="Blockchain"/>
     <img src="https://img.shields.io/badge/CyberSecurity-InfoSec-0A7A3E?style=flat-square" alt="CyberSecurity"/>
+    <img src="https://img.shields.io/badge/Semiconductor-Digital%20IC%20Verification-2B5B84?style=flat-square" alt="Semiconductor"/>
     <img src="https://img.shields.io/badge/Tokyo-UTokyo-1F4E79?style=flat-square" alt="Tokyo"/>
     <a href="https://geeekerk.github.io/"><img src="https://img.shields.io/badge/blog-geeekerk.github.io-9cf?style=flat-square" alt="blog"/></a>
   </p>
@@ -26,7 +27,7 @@
     <td width="100%">
       <h3><a href="https://geeekerk.github.io/setsuna/">🌸 刹那 · Setsuna｜刹那花鉴</a></h3>
       <p><b>为美之一瞬，留一帧物哀。</b><br/><samp>せつな — 一瞬の美を、永遠に。</samp></p>
-      <p>一部记录日本 <b>以泡沫经济为代表的那个Golden J-Pop时代</b>女性盛放之美的非商业影像志。像《诗经》里的采风官采集一方风土，把镜头停在她们人生最巅峰的一瞬——<b>只留盛放，不问迟暮</b>。
+      <p>一部记录日本 <b>1950–2018</b>（战后重建之后至令和改元前）女性盛放之美的非商业影像志。像《诗经》里的采风官采集一方风土，把镜头停在她们人生最巅峰的一瞬——<b>只留盛放，不问迟暮</b>。<br/>Claude 暖纸极简编辑风前端（「花鉴 / 物哀」双入口、米白/月夜双主题）· 把策展纪律写进 Zod 硬校验 · GitHub Pages 托管代码，Cloudflare R2 独立托管影像。</p>
       <p>
         <b><a href="https://geeekerk.github.io/setsuna/">线上赏鉴 →</a></b> · <a href="https://github.com/GeeekerK/setsuna">GitHub 源码</a> · <a href="https://geeekerk.github.io/setsuna/about/">物哀与策展理念</a><br/>
         <samp>Astro 7 · TypeScript · Zod 4 · Cloudflare R2 · GitHub Pages</samp>
